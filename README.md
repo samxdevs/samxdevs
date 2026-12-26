@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Suman Mondal. AI, edge devices and mobile apps." src="assets/banner-light.svg" width="100%">
+  <img alt="SAM X DEVS. AI, edge devices and mobile apps." src="assets/banner-light.svg" width="100%">
 </picture>
 
 I'm Sam, a B.Tech AI student at Amity University, Noida (class of 2028). I build AI that keeps working without the internet: on a Jetson Nano in a field, on a phone with no signal, on hardware I wired up myself.
