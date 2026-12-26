@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="samXdev. AI, edge devices and mobile apps.">
+<defs>
+<filter id="p" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="5" seed="4"/><feDiffuseLighting lighting-color="#eee3cd" surfaceScale="1" diffuseConstant="1.13"><feDistantLight azimuth="50" elevation="62"/></feDiffuseLighting></filter>
+<clipPath id="c"><rect width="840" height="220" rx="10"/></clipPath>
+</defs>
+<g clip-path="url(#c)"><rect width="840" height="220" fill="#eee3cd" filter="url(#p)"/></g>
+<rect x=".75" y=".75" width="838.5" height="218.5" rx="9.5" fill="none" stroke="#d8c8a9" stroke-width="1.5"/>
+<text x="40" y="114" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="60" font-weight="700" letter-spacing="-1.4" fill="#2e261f">sam<tspan fill="#a8481f">X</tspan>dev</text>
+<text x="42" y="154" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="22" fill="#6a5b4b">AI, edge devices and mobile apps</text>
+<g transform="translate(694 110) rotate(-14)" fill="none" stroke="#a8481f" stroke-linecap="round"><g stroke-width="2.4" stroke-dasharray="0 8.5"><ellipse cy="-50" rx="37" ry="10"/><ellipse cy="50" rx="37" ry="10"/><ellipse cy="-32" rx="53" ry="15"/><ellipse cy="32" rx="53" ry="15"/><ellipse cy="-11" rx="61" ry="17"/><ellipse cy="11" rx="61" ry="17"/><circle r="62"/></g><ellipse rx="100" ry="24" stroke-opacity=".6"/><circle cx="86" cy="-12.2" r="5" fill="#a8481f" stroke="none"/></g>
+</svg>
