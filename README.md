@@ -3,9 +3,9 @@
   <img alt="SAM X DEVS. AI, edge devices and mobile apps." src="assets/banner-light.svg" width="100%">
 </picture>
 
-I'm Sam, a B.Tech AI student at Amity University, Noida (class of 2028). I build AI that keeps working without the internet: on a Jetson Nano in a field, on a phone with no signal, on hardware I wired up myself.
+I like building AI that keeps working without the internet: on a small computer in a field, on a phone with no signal, on hardware I wired up myself.
 
-**Open to AI/ML and software internships.**
+Right now I'm learning more about computer vision on small devices, robotics and AI agents.
 
 [Email](mailto:samxdevs@gmail.com) · [Portfolio](https://samxdevs.github.io) · [LeetCode](https://leetcode.com/u/samxdevs/)
 
@@ -24,7 +24,7 @@ A command-line tool that puts several AI coding agents on one project. They spli
 <sub>Node.js · MCP · Agent Client Protocol</sub>
 
 **[SPROUT](https://github.com/samxdevs/sprout-rover)**<br>
-A farm rover that spots crop disease and sprays only where it's needed. 2nd place, Amity Ideathon.<br>
+A farm rover that spots crop disease and sprays only where it's needed. 2nd place at an ideathon.<br>
 <sub>YOLOv8 · Raspberry Pi · TypeScript</sub>
 
 **[Offline Face ID](https://github.com/samxdevs/NHAI_HACKATHON)**<br>
